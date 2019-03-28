@@ -16,3 +16,5 @@ I am sure there are many of these lists, all illustrating -one way or the other-
 10. [[Governance though policy-driven everything|10.-Governance-though-policy-driven-everything]]
 
 Taking even a select few of these attributes can dramatically improve not only the experience for the development community around your project, but also enhance the experience for the users of your application though moving to a more agile application lifecycle. 
+
+For the purpose of illustrating the different attributes, we will use a sample application. The code for which is part of this repository. 
