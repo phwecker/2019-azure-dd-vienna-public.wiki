@@ -13,8 +13,8 @@ I am sure there are many of these lists, all illustrating -one way or the other-
 ]]
 6. [[Ensure portability though independence from infrastructure and operating system dependencies|6.-Ensure-portability-though-independence-from-infrastructure-and-operating-system-dependencies]]
 7. [[Flexibility though deployment on elastic, self-service or automatic-service infrastructure|7.-Flexibility-though-deployment-on-elastic,-self-service-or-automatic-service-infrastructure]]
-8. [[Agility though applying DevOps in an end-to-end, well planned way||8.-Agility-though-applying-DevOps-in-an-end-to-end,-well-planned-way]]
+8. [[Agility though applying DevOps in an end-to-end, well planned way|8.-Agility-though-applying-DevOps-in-an-end-to-end,-well-planned-way]]
 9. [[Automate, automate, automate ...|9.-Automate,-automate,-automate ...]]
-10. [[Governance though policy-driven everything||10.-Governance-though-policy-driven-everything]
+10. [[Governance though policy-driven everything|10.-Governance-though-policy-driven-everything]
 
 Taking even a select few of these attributes can dramatically improve not only the experience for the development community around your project, but also enhance the experience for the users of your application though moving to a more agile application lifecycle. 
