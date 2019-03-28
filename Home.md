@@ -5,7 +5,7 @@ While cloud-native is a fashionable term these days, really the idea behind thes
 I am sure there are many of these lists, all illustrating -one way or the other- what makes a cloud-native application. So by no means should this list be considered the one and only ;) 
 
 1. [[Modular and portable though the use of lightweight containers|1.-Modular-and-portable-though-the-use-of-lightweight-containers]]
-2. [[The right tool for the job; the right language for the occasion|2.-The-right-tool-for-the-job;-the-right-language-for- the-occasion]]
+2. [[The right tool for the job; the right language for the occasion|2.-The-right-tool-for-the-job;-the-right-language-for-the-occasion]]
 3. [[Independent through loose coupling of services|3.-Independent-through-loose-coupling-of-services
 ]]
 4. [[Structured communication though use of APIs towards and between services|4.-Structured-communication-though-use-of-APIs-towards-and-between-services]]
