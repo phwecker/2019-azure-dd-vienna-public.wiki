@@ -6,11 +6,9 @@ I am sure there are many of these lists, all illustrating -one way or the other-
 
 1. [[Modular and portable though the use of lightweight containers|1.-Modular-and-portable-though-the-use-of-lightweight-containers]]
 2. [[The right tool for the job; the right language for the occasion|2.-The-right-tool-for-the-job;-the-right-language-for-the-occasion]]
-3. [[Independent through loose coupling of services|3.-Independent-through-loose-coupling-of-services
-]]
+3. [[Independent through loose coupling of services|3.-Independent-through-loose-coupling-of-services]]
 4. [[Structured communication though use of APIs towards and between services|4.-Structured-communication-though-use-of-APIs-towards-and-between-services]]
-5. [[Be tidy and cleanly separate stateful from stateless|5.-Be-tidy-and-cleanly-separate-stateful-from-stateless 
-]]
+5. [[Be tidy and cleanly separate stateful from stateless|5.-Be-tidy-and-cleanly-separate-stateful-from-stateless]]
 6. [[Ensure portability though independence from infrastructure and operating system dependencies|6.-Ensure-portability-though-independence-from-infrastructure-and-operating-system-dependencies]]
 7. [[Flexibility though deployment on elastic, self-service or automatic-service infrastructure|7.-Flexibility-though-deployment-on-elastic,-self-service-or-automatic-service-infrastructure]]
 8. [[Agility though applying DevOps in an end-to-end, well planned way|8.-Agility-though-applying-DevOps-in-an-end-to-end,-well-planned-way]]
